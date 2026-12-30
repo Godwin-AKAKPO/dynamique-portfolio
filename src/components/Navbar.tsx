@@ -61,6 +61,11 @@ export function Navbar() {
     }
   };
 
+  // La barre d'état de l'application installée suit le thème choisi.
+  useEffect(() => {
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", dark ? "#0c1a14" : "#f7faf7");
+  }, [dark]);
+
   const link = (key: PageKey, onClick?: () => void) => (
     <NavLink to={paths[key]} end className={({ isActive }) => (isActive ? "is-active" : undefined)} onClick={onClick}>
       {t.nav[key]}
