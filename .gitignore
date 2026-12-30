@@ -1,0 +1,10 @@
+node_modules
+dist
+# Généré à partir de content/ par scripts/build-content.mjs
+src/generated
+public/uploads/publications.bib
+.env*
+!.env.example
+.vercel
+*.log
+.DS_Store
