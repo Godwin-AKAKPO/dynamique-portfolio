@@ -1,0 +1,115 @@
+{
+  "siteTitleSuffix": "Portfolio académique",
+  "nav": {
+    "home": "Accueil",
+    "research": "Recherche",
+    "publications": "Publications",
+    "teaching": "Enseignement",
+    "supervision": "Encadrement",
+    "activities": "Activités",
+    "contact": "Contact"
+  },
+  "ui": {
+    "menu": "Menu",
+    "language": "Langue",
+    "otherLanguage": "English",
+    "theme": "Changer de thème",
+    "skip": "Aller au contenu",
+    "footer": "Maquette : profil et contenus fictifs.",
+    "profiles": "Profils"
+  },
+  "home": {
+    "about": "À propos",
+    "education": "Formation",
+    "memoir": "Mémoire",
+    "cv": "Curriculum vitæ",
+    "cvText": "CV complet téléchargeable en français et en anglais.",
+    "cvUpdated": "Dernière mise à jour :",
+    "cvFr": "CV en français (PDF)",
+    "cvEn": "CV in English (PDF)",
+    "downloadCv": "Télécharger le CV (PDF)",
+    "researchTeaser": "Recherche",
+    "readResearch": "Page Recherche",
+    "selectedPublications": "Publications récentes",
+    "seeAll": "Toutes les publications",
+    "latestNews": "Actualités récentes"
+  },
+  "research": {
+    "thesis": "Thèse en cours",
+    "areas": "Axes de recherche",
+    "projects": "Projets, collaborations, jeux de données et codes",
+    "visit": "Voir le projet",
+    "fields": {
+      "title": "Titre",
+      "question": "Problématique",
+      "supervisors": "Direction",
+      "laboratory": "Laboratoire",
+      "doctoralSchool": "École doctorale",
+      "cotutelle": "Cotutelle",
+      "progress": "Avancement"
+    },
+    "projectsShort": "Projets"
+  },
+  "publications": {
+    "downloadBib": "Télécharger toutes les références (BibTeX)",
+    "onThisPage": "Sur cette page",
+    "allYears": "Toutes les années",
+    "filterYear": "Filtrer par année",
+    "cite": "Citer",
+    "copy": "Copier",
+    "copied": "Copié",
+    "pdf": "PDF",
+    "code": "Code",
+    "slides": "Diapositives",
+    "types": {
+      "journal": "Articles de revue",
+      "conference": "Actes de conférence",
+      "chapter": "Chapitres d'ouvrage",
+      "preprint": "Prépublications",
+      "poster": "Posters"
+    },
+    "talks": "Communications et conférences",
+    "talksText": "Présentations orales, posters, séminaires, conférences et écoles.",
+    "talkTypes": {
+      "oral": "Oral",
+      "poster": "Poster",
+      "seminar": "Séminaire",
+      "school": "École"
+    },
+    "search": "Rechercher un titre, un auteur, une revue",
+    "allTypes": "Tous les types",
+    "type": "Type",
+    "year": "Année",
+    "resultOne": "publication",
+    "resultMany": "publications",
+    "none": "Aucune publication ne correspond à ces critères.",
+    "reset": "Effacer les filtres",
+    "typeOne": {
+      "journal": "Article de revue",
+      "conference": "Actes de conférence",
+      "chapter": "Chapitre d'ouvrage",
+      "preprint": "Prépublication",
+      "poster": "Poster"
+    }
+  },
+  "activities": {
+    "news": "Actualités",
+    "services": "Services à la communauté",
+    "awards": "Distinctions, bourses et financements"
+  },
+  "contact": {
+    "lab": "Laboratoire",
+    "email": "E-mail",
+    "form": "Formulaire de contact"
+  },
+  "timeline": {
+    "label": "Parcours année par année",
+    "lanes": {
+      "education": "Formation",
+      "publications": "Publications",
+      "talks": "Communications",
+      "awards": "Distinctions"
+    },
+    "hint": "Survolez ou touchez un repère pour voir son intitulé. Un clic, ou un second toucher, ouvre l'élément."
+  }
+}
