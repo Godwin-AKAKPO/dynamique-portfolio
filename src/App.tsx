@@ -2,6 +2,7 @@ import { useEffect, type ComponentType } from "react";
 import { BrowserRouter, Link, Outlet, Route, Routes, useLocation } from "react-router-dom";
 import { Footer } from "@/components/Footer";
 import { Navbar } from "@/components/Navbar";
+import { Preloader } from "@/components/Preloader";
 import { PageBanner } from "@/components/ui";
 import { PAGE_KEYS, PATHS, useSite, type PageKey } from "@/lib/routes";
 import { ActivitiesPage } from "@/pages/ActivitiesPage";
@@ -41,6 +42,7 @@ function Layout() {
       <a href="#contenu" className="ac-skip">
         {t.ui.skip}
       </a>
+      <Preloader name={c.author.name} />
       <Navbar />
       <main id="contenu">
         <Outlet />
