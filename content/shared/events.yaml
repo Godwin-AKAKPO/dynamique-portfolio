@@ -1,0 +1,46 @@
+# DONNÉES DE TEST FICTIVES — une seule copie pour les deux langues.
+# title / event / summary : chaîne ou { fr, en }. type : oral | poster | seminar | school
+- title:
+    fr: "Des résumés fidèles, pas seulement plus courts"
+    en: "Faithful summaries, not just shorter ones"
+  date: 2026-06-15
+  event: { fr: "Journées fictives du document numérique", en: "Fictional Digital Document Days" }
+  location: "Nantes, France"
+  type: oral
+  summary:
+    fr: "Présentation des critères utilisés pour juger qu'un résumé automatique n'ajoute rien au texte source."
+    en: "Talk on the criteria used to judge that an automatic summary adds nothing to the source text."
+  slides: "https://example.com/lea-fontaine/slides-2026"
+- title:
+    fr: "Surligner la question, la méthode et les limites"
+    en: "Highlighting the question, the method and the limitations"
+  date: 2026-03-12
+  event: { fr: "Séminaire du LDM", en: "LDM seminar" }
+  location: "Valclaire, France"
+  type: seminar
+  summary:
+    fr: "Démonstration du prototype Lectio sur trois articles de biologie, d'histoire et d'informatique."
+    en: "Demo of the Lectio prototype on three papers in biology, history and computer science."
+  slides: ""
+- title:
+    fr: "Premiers retours de lecteurs non spécialistes"
+    en: "First feedback from non-specialist readers"
+  date: 2025-09-08
+  event: { fr: "École d'été fictive en TAL", en: "Fictional NLP summer school" }
+  location: "Grenoble, France"
+  type: poster
+  summary:
+    fr: "Poster sur une expérience pilote : dix lecteurs, trois articles, avec et sans aide automatique."
+    en: "Poster on a pilot study: ten readers, three papers, with and without automatic assistance."
+  slides: "https://example.com/lea-fontaine/poster-2025"
+- title:
+    fr: "École d'été : évaluation humaine des textes générés"
+    en: "Summer school: human evaluation of generated text"
+  date: 2025-07-02
+  event: { fr: "École d'été Évaluation des textes", en: "Text Evaluation summer school" }
+  location: "Lisbonne, Portugal"
+  type: school
+  summary:
+    fr: "Participation à l'école, sans communication. Cours suivis : protocoles d'annotation et accord entre annotateurs."
+    en: "Attendance at the school, with no presentation. Courses taken: annotation protocols and annotator agreement."
+  slides: ""
