@@ -757,3 +757,11 @@ address {
 .lx-footer-links {
   display: flex;
 }
+
+/* Animation d'entrée : le nom complet tient sur une ligne, même sur téléphone */
+.lx-load-text {
+  font-size: min(40px, calc(76vw / var(--letters)));
+  letter-spacing: 0.375em;
+  margin-right: -0.375em;
+  white-space: pre;
+}
