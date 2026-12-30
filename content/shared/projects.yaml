@@ -1,0 +1,16 @@
+# DONNÉES DE TEST FICTIVES. title / summary : chaîne ou { fr, en }. url : lien (facultatif).
+- title: { fr: "Corpus LectureClaire", en: "LectureClaire corpus" }
+  summary:
+    fr: "Jeu de données fictif : 120 articles courts, chacun accompagné d'un résumé écrit par l'auteur et de questions de compréhension pour un lecteur non spécialiste."
+    en: "Fictional dataset: 120 short papers, each with the author's abstract and comprehension questions for a non-specialist reader."
+  url: "https://example.com/lea-fontaine/lectureclaire"
+- title: { fr: "Prototype Lectio", en: "Lectio prototype" }
+  summary:
+    fr: "Code fictif d'une interface qui surligne, dans un PDF, les phrases correspondant à la question, à la méthode et aux limites."
+    en: "Fictional code for an interface that highlights, in a PDF, the sentences matching the question, the method and the limitations."
+  url: "https://example.com/lea-fontaine/lectio"
+- title: { fr: "Collaboration avec l'atelier Lecture et savoirs", en: "Collaboration with the Reading and Knowledge workshop" }
+  summary:
+    fr: "Groupe de lecture mensuel, fictif, qui teste les aides à la lecture avec des étudiants d'autres disciplines."
+    en: "Fictional monthly reading group that tests the reading aids with students from other disciplines."
+  url: ""
