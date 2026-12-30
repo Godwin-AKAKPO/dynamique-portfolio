@@ -730,7 +730,7 @@ address {
   }
 }
 
-/* Le menu complet reste accessible sur téléphone (la barre du bas n'a que 4 raccourcis) */
+/* Le menu complet reste accessible sur téléphone (la barre du bas a 4 raccourcis et « Plus ») */
 @media (max-width: 1245px) {
   .lx-header .lx-burger {
     display: inline-flex;
@@ -738,7 +738,7 @@ address {
 }
 
 .lx-tabbar {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
 .lx-nav-links a {
@@ -764,4 +764,89 @@ address {
   letter-spacing: 0.375em;
   margin-right: -0.375em;
   white-space: pre;
+}
+
+/* Onglet « Plus » de la barre du bas et son panneau (téléphone uniquement) */
+.lx-tabbar button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.18rem;
+  min-height: 52px;
+  padding: 0.3rem 0.1rem;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
+  color: var(--linx-muted);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.15;
+  cursor: pointer;
+}
+
+.lx-tabbar button.is-active {
+  background: color-mix(in srgb, var(--linx-accent) 16%, transparent);
+  color: var(--linx-accent);
+}
+
+.ac-more-backdrop,
+.ac-more-sheet {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .ac-more-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 45;
+    display: block;
+    border: 0;
+    background: rgba(7, 17, 14, 0.45);
+  }
+
+  .ac-more-sheet {
+    position: fixed;
+    right: 0.6rem;
+    bottom: calc(4.6rem + env(safe-area-inset-bottom));
+    left: 0.6rem;
+    z-index: 48;
+    display: grid;
+    padding: 0.5rem;
+    border: 1px solid var(--linx-line);
+    border-radius: 22px;
+    background: var(--linx-card);
+    animation: lx-cv-note-in 0.22s ease;
+  }
+
+  .ac-more-sheet a {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    min-height: 54px;
+    padding: 0 1rem;
+    border-radius: 16px;
+    color: var(--linx-text);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .ac-more-sheet a.is-active {
+    background: color-mix(in srgb, var(--linx-accent) 16%, transparent);
+    color: var(--linx-accent);
+  }
+}
+
+@media (max-width: 420px) {
+  .lx-tabbar a,
+  .lx-tabbar button {
+    font-size: 10px;
+    letter-spacing: -0.02em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ac-more-sheet {
+    animation: none;
+  }
 }
