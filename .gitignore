@@ -3,6 +3,7 @@ dist
 # Généré à partir de content/ par scripts/build-content.mjs
 src/generated
 public/uploads/publications.bib
+public/manifest.webmanifest
 .env*
 !.env.example
 .vercel
