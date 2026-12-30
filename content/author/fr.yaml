@@ -1,0 +1,58 @@
+# DONNÉES DE TEST FICTIVES (Léa Fontaine, Université de Valclaire).
+# À remplacer par les vraies informations : docs/INFOS-A-FOURNIR.md
+# Même structure que en.yaml (les liens sont à répéter dans les 2 fichiers).
+name: "Léa Fontaine"
+# Photo : image d'illustration libre de droits, à remplacer (docs/CREDITS.md). Sans cette ligne, les initiales s'affichent.
+photo: "/images/me.jpg"
+role: "Doctorante en intelligence artificielle"
+tagline: "Modèles de langue pour aider à lire les articles scientifiques sans en déformer le sens."
+affiliations:
+  - name: "Laboratoire Documents et Modèles (LDM)"
+  - name: "Université de Valclaire"
+links:
+  - { type: email, label: "E-mail institutionnel", url: "mailto:lea.fontaine@valclaire.example" }
+  - { type: scholar, label: "Google Scholar", url: "https://example.com/lea-fontaine/scholar" }
+  - { type: orcid, label: "ORCID", url: "https://example.com/lea-fontaine/orcid" }
+  - { type: researchgate, label: "ResearchGate", url: "https://example.com/lea-fontaine/researchgate" }
+  - { type: dblp, label: "DBLP", url: "https://example.com/lea-fontaine/dblp" }
+  - { type: linkedin, label: "LinkedIn", url: "https://example.com/lea-fontaine/linkedin" }
+  - { type: github, label: "GitHub", url: "https://example.com/lea-fontaine/github" }
+# Nom tel qu'écrit dans publications.bib (« Nom, Prénom ») : sert à le mettre en gras dans les listes.
+bibtexName: "Fontaine, Léa"
+cvUpdated: "octobre 2026"
+bio: |
+  Léa Fontaine est doctorante en informatique à l'Université de Valclaire, au Laboratoire Documents et Modèles. Elle travaille sur des outils qui aident à lire un article scientifique : résumés fidèles au texte, définitions des termes difficiles et repérage des limites annoncées par les auteurs.
+
+  Avant la thèse, elle a suivi un master en traitement automatique des langues, après une licence d'informatique. Son mémoire de master portait sur l'évaluation de résumés produits par des modèles de langue, lorsque le lecteur n'est pas spécialiste du domaine.
+
+  Elle enseigne l'introduction à la programmation et un cours de traitement automatique des langues, et elle participe à des actions de vulgarisation auprès de lycéens.
+education:
+  - degree: "Doctorat en informatique"
+    institution: "Université de Valclaire"
+    start: "2024"
+    end: "en cours"
+    summary: "Sujet : lecture assistée des articles scientifiques. Directeur : Hugo Martin. Co-directrice : Inès Bernard."
+  - degree: "Master informatique, parcours traitement automatique des langues"
+    institution: "Université de Valclaire"
+    start: "2022"
+    end: "2024"
+    summary: "Mémoire : Évaluer la fidélité des résumés automatiques pour un lecteur non spécialiste. Encadrante : Inès Bernard."
+    url: "https://example.com/lea-fontaine/memoire-master"
+  - degree: "Licence informatique"
+    institution: "Université de Rivemont"
+    start: "2019"
+    end: "2022"
+    summary: "Projet de fin d'études : un petit moteur de recherche sur un corpus de cours."
+awards:
+  - title: "Bourse doctorale"
+    awarder: "Région Valclaire"
+    date: "2024-10-01"
+    summary: "Financement de la thèse pour trois ans."
+  - title: "Prix du meilleur mémoire de master"
+    awarder: "Université de Valclaire"
+    date: "2024-09-15"
+    summary: "Décerné pour le mémoire sur l'évaluation des résumés automatiques."
+  - title: "Aide à la mobilité pour une école d'été"
+    awarder: "Fondation Exemple"
+    date: "2025-06-01"
+    summary: "Prise en charge du déplacement pour une école d'été en traitement automatique des langues."
