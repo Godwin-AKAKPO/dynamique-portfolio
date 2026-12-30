@@ -1,0 +1,58 @@
+# FICTIONAL TEST DATA (Léa Fontaine, University of Valclaire).
+# Replace with real information: docs/INFOS-A-FOURNIR.md
+# Same structure as fr.yaml (links must be repeated in both files).
+name: "Léa Fontaine"
+# Photo: royalty-free stock picture, to be replaced (docs/CREDITS.md). Without this line, initials are shown.
+photo: "/images/me.jpg"
+role: "PhD student in artificial intelligence"
+tagline: "Language models that help people read scientific papers without distorting their meaning."
+affiliations:
+  - name: "Documents and Models Laboratory (LDM)"
+  - name: "University of Valclaire"
+links:
+  - { type: email, label: "Institutional e-mail", url: "mailto:lea.fontaine@valclaire.example" }
+  - { type: scholar, label: "Google Scholar", url: "https://example.com/lea-fontaine/scholar" }
+  - { type: orcid, label: "ORCID", url: "https://example.com/lea-fontaine/orcid" }
+  - { type: researchgate, label: "ResearchGate", url: "https://example.com/lea-fontaine/researchgate" }
+  - { type: dblp, label: "DBLP", url: "https://example.com/lea-fontaine/dblp" }
+  - { type: linkedin, label: "LinkedIn", url: "https://example.com/lea-fontaine/linkedin" }
+  - { type: github, label: "GitHub", url: "https://example.com/lea-fontaine/github" }
+# Name as written in publications.bib ("Last, First"): used to bold it in lists.
+bibtexName: "Fontaine, Léa"
+cvUpdated: "October 2026"
+bio: |
+  Léa Fontaine is a PhD student in computer science at the University of Valclaire, in the Documents and Models Laboratory. She builds tools that help people read a scientific paper: summaries faithful to the text, definitions of difficult terms, and highlights of the limitations stated by the authors.
+
+  Before the PhD she completed a master's degree in natural language processing, after a bachelor's degree in computer science. Her master's thesis studied how to evaluate summaries produced by language models when the reader is not a specialist in the field.
+
+  She teaches introductory programming and a course on natural language processing, and she takes part in outreach sessions for high-school students.
+education:
+  - degree: "PhD in computer science"
+    institution: "University of Valclaire"
+    start: "2024"
+    end: "ongoing"
+    summary: "Topic: assisted reading of scientific papers. Supervisor: Hugo Martin. Co-supervisor: Inès Bernard."
+  - degree: "MSc in computer science, natural language processing track"
+    institution: "University of Valclaire"
+    start: "2022"
+    end: "2024"
+    summary: "Thesis: Evaluating the faithfulness of automatic summaries for a non-specialist reader. Supervisor: Inès Bernard."
+    url: "https://example.com/lea-fontaine/masters-thesis"
+  - degree: "BSc in computer science"
+    institution: "University of Rivemont"
+    start: "2019"
+    end: "2022"
+    summary: "Final-year project: a small search engine over a corpus of course materials."
+awards:
+  - title: "Doctoral scholarship"
+    awarder: "Valclaire Region"
+    date: "2024-10-01"
+    summary: "Three-year funding for the PhD."
+  - title: "Best master's thesis award"
+    awarder: "University of Valclaire"
+    date: "2024-09-15"
+    summary: "Awarded for the thesis on evaluating automatic summaries."
+  - title: "Travel grant for a summer school"
+    awarder: "Exemple Foundation"
+    date: "2025-06-01"
+    summary: "Travel support for a summer school in natural language processing."
