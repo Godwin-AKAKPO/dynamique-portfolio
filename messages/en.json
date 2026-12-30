@@ -1,0 +1,115 @@
+{
+  "siteTitleSuffix": "Academic portfolio",
+  "nav": {
+    "home": "Home",
+    "research": "Research",
+    "publications": "Publications",
+    "teaching": "Teaching",
+    "supervision": "Supervision",
+    "activities": "Activities",
+    "contact": "Contact"
+  },
+  "ui": {
+    "menu": "Menu",
+    "language": "Language",
+    "otherLanguage": "Français",
+    "theme": "Toggle theme",
+    "skip": "Skip to content",
+    "footer": "Design preview: fictional profile and content.",
+    "profiles": "Profiles"
+  },
+  "home": {
+    "about": "About",
+    "education": "Education",
+    "memoir": "Thesis",
+    "cv": "Curriculum vitæ",
+    "cvText": "Full CV available for download in French and English.",
+    "cvUpdated": "Last updated:",
+    "cvFr": "CV en français (PDF)",
+    "cvEn": "CV in English (PDF)",
+    "downloadCv": "Download CV (PDF)",
+    "researchTeaser": "Research",
+    "readResearch": "Research page",
+    "selectedPublications": "Recent publications",
+    "seeAll": "All publications",
+    "latestNews": "Latest news"
+  },
+  "research": {
+    "thesis": "Ongoing PhD thesis",
+    "areas": "Research areas",
+    "projects": "Projects, collaborations, datasets and code",
+    "visit": "View project",
+    "fields": {
+      "title": "Title",
+      "question": "Research question",
+      "supervisors": "Supervisors",
+      "laboratory": "Laboratory",
+      "doctoralSchool": "Doctoral school",
+      "cotutelle": "Joint supervision",
+      "progress": "Progress"
+    },
+    "projectsShort": "Projects"
+  },
+  "publications": {
+    "downloadBib": "Download all references (BibTeX)",
+    "onThisPage": "On this page",
+    "allYears": "All years",
+    "filterYear": "Filter by year",
+    "cite": "Cite",
+    "copy": "Copy",
+    "copied": "Copied",
+    "pdf": "PDF",
+    "code": "Code",
+    "slides": "Slides",
+    "types": {
+      "journal": "Journal articles",
+      "conference": "Conference proceedings",
+      "chapter": "Book chapters",
+      "preprint": "Preprints",
+      "poster": "Posters"
+    },
+    "talks": "Talks and conferences",
+    "talksText": "Oral presentations, posters, seminars, conferences and schools.",
+    "talkTypes": {
+      "oral": "Oral",
+      "poster": "Poster",
+      "seminar": "Seminar",
+      "school": "School"
+    },
+    "search": "Search by title, author or journal",
+    "allTypes": "All types",
+    "type": "Type",
+    "year": "Year",
+    "resultOne": "publication",
+    "resultMany": "publications",
+    "none": "No publication matches these filters.",
+    "reset": "Clear filters",
+    "typeOne": {
+      "journal": "Journal article",
+      "conference": "Conference paper",
+      "chapter": "Book chapter",
+      "preprint": "Preprint",
+      "poster": "Poster"
+    }
+  },
+  "activities": {
+    "news": "News",
+    "services": "Service to the community",
+    "awards": "Awards, scholarships and funding"
+  },
+  "contact": {
+    "lab": "Laboratory",
+    "email": "E-mail",
+    "form": "Contact form"
+  },
+  "timeline": {
+    "label": "Career, year by year",
+    "lanes": {
+      "education": "Education",
+      "publications": "Publications",
+      "talks": "Talks",
+      "awards": "Awards"
+    },
+    "hint": "Hover over or tap a mark to see its title. Click, or tap again, to open it."
+  }
+}
