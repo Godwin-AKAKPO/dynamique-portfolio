@@ -80,4 +80,28 @@ mkdirSync("src/generated", { recursive: true });
 mkdirSync("public/uploads", { recursive: true });
 writeFileSync("src/generated/content.json", JSON.stringify(content));
 copyFileSync("content/shared/publications.bib", "public/uploads/publications.bib");
+
+// Application installable : le nom affiché sous l'icône vient du profil.
+const { name, role } = fr.author;
+const icon = (file, sizes, purpose) => ({ src: `/icons/${file}`, sizes, type: "image/png", purpose });
+writeFileSync(
+  "public/manifest.webmanifest",
+  JSON.stringify({
+    id: "/",
+    name,
+    short_name: name,
+    description: role,
+    lang: "fr",
+    start_url: "/",
+    scope: "/",
+    display: "standalone",
+    background_color: "#07110e",
+    theme_color: "#f7faf7",
+    icons: [
+      icon("icon-192.png", "192x192", "any"),
+      icon("icon-512.png", "512x512", "any"),
+      icon("icon-maskable-512.png", "512x512", "maskable"),
+    ],
+  }),
+);
 console.log(`Contenu prêt : ${content.publications.length} publications, ${content.events.length} communications.`);
