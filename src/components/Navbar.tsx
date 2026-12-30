@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-import { BookOpen, FlaskConical, Home, Mail, Menu, Moon, Sun, X } from "lucide-react";
+import { BookOpen, CalendarDays, Ellipsis, FlaskConical, GraduationCap, Home, Mail, Menu, Moon, Sun, Users, X } from "lucide-react";
 import { PAGE_KEYS, PATHS, useSite, type PageKey } from "@/lib/routes";
 
 const TABS: { key: PageKey; icon: typeof Home }[] = [
@@ -10,10 +10,18 @@ const TABS: { key: PageKey; icon: typeof Home }[] = [
   { key: "contact", icon: Mail },
 ];
 
+// Pages rangées sous « Plus » dans la barre du bas.
+const MORE: { key: PageKey; icon: typeof Home }[] = [
+  { key: "teaching", icon: GraduationCap },
+  { key: "supervision", icon: Users },
+  { key: "activities", icon: CalendarDays },
+];
+
 export function Navbar() {
   const { locale, page, paths, t, c } = useSite();
   const [sticky, setSticky] = useState(false);
   const [open, setOpen] = useState(false);
+  const [more, setMore] = useState(false);
   const [dark, setDark] = useState(() => document.documentElement.classList.contains("dark"));
   const other = locale === "fr" ? "en" : "fr";
 
@@ -34,6 +42,13 @@ export function Navbar() {
       window.removeEventListener("keydown", onKey);
     };
   }, [open]);
+
+  useEffect(() => {
+    if (!more) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setMore(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [more]);
 
   const toggleTheme = () => {
     const next = !dark;
@@ -98,13 +113,37 @@ export function Navbar() {
         </>
       )}
 
+      {more && (
+        <>
+          <button type="button" className="ac-more-backdrop" aria-label={closeLabel} onClick={() => setMore(false)} />
+          <nav id="plus" className="ac-more-sheet" aria-label={t.ui.more}>
+            {MORE.map(({ key, icon: Icon }) => (
+              <NavLink key={key} to={paths[key]} end className={({ isActive }) => (isActive ? "is-active" : undefined)} onClick={() => setMore(false)}>
+                <Icon size={22} />
+                {t.nav[key]}
+              </NavLink>
+            ))}
+          </nav>
+        </>
+      )}
+
       <nav className="lx-tabbar" aria-label={t.ui.menu}>
         {TABS.map(({ key, icon: Icon }) => (
-          <NavLink key={key} to={paths[key]} end className={({ isActive }) => (isActive ? "is-active" : undefined)}>
+          <NavLink key={key} to={paths[key]} end className={({ isActive }) => (isActive ? "is-active" : undefined)} onClick={() => setMore(false)}>
             <Icon size={20} />
             <span>{t.nav[key]}</span>
           </NavLink>
         ))}
+        <button
+          type="button"
+          className={more || MORE.some((m) => m.key === page) ? "is-active" : undefined}
+          aria-expanded={more}
+          aria-controls="plus"
+          onClick={() => setMore(!more)}
+        >
+          <Ellipsis size={20} />
+          <span>{t.ui.more}</span>
+        </button>
       </nav>
     </>
   );
